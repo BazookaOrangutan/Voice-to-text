@@ -1,0 +1,9 @@
+services:
+  voice-app:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./static:/app/static
+    environment:
+      - PYTHONUNBUFFERED=1
